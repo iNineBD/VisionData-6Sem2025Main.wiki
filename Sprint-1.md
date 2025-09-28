@@ -15,7 +15,7 @@ Paralelamente, investimos em bases sólidas de infraestrutura:
 
 - Infraestrutura em VM Centralizada: Configuração de uma Máquina Virtual (VM) unificada para centralizar todas as ferramentas de desenvolvimento e os projetos. Isso garante um acesso padronizado aos data stores (bancos de dados relacional e vetorizado), otimizando o desenvolvimento e a integração.
 
-# Diagrama de Entidade de Relacionamento (DER) 
+# Banco de dados 
 ## Modelagem DW
 O modelo DW foi estabelecido para suportar as análises quantitativas, utilizando um esquema que favorece a performance na consulta de métricas de negócios.
 
