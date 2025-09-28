@@ -400,5 +400,9 @@ https://github.com/user-attachments/assets/30d9abb9-9cf5-449f-801c-5940ac5bfc88
 
 # Conclusão 
 Ao final desta Sprint 1, todas as atividades propostas foram concluídas com sucesso. 🥳
+
 Estabelecemos os pilares de infraestrutura (CI/CD, SonarQube, VM) e entregamos funcionalidades cruciais para o cliente (Dashboards via DW, Busca Vetorizada e Log de Atividades). A base para a análise de dados e a experiência de busca do usuário foi significativamente aprimorada.
+
 Com essa fundação sólida, a equipe está pronta para avançar para as próximas etapas de desenvolvimento.
+
+# Burndown
