@@ -13,7 +13,7 @@ Paralelamente, investimos em bases sólidas de infraestrutura:
 
 - Qualidade de Código: Implementação de testes estáticos via SonarQube para monitoramento contínuo da qualidade e segurança do código.
 
-- Ambiente de Banco Comum: Estabelecimento de um ambiente padronizado (VM) para acesso ao banco de dados, facilitando o desenvolvimento e a integração.
+- Infraestrutura em VM Centralizada: Configuração de uma Máquina Virtual (VM) unificada para centralizar todas as ferramentas de desenvolvimento e os projetos. Isso garante um acesso padronizado aos data stores (bancos de dados relacional e vetorizado), otimizando o desenvolvimento e a integração.
 
 # Diagrama de Entidade de Relacionamento (DER) 
 ## Modelagem DW
