@@ -378,7 +378,7 @@ O mapeamento abaixo detalha a estrutura do índice de tickets, otimizado para a 
 </details>
 
 
-# Painel com os Dashboards 📈 
+# 📈 Painel com os Dashboards  
 O painel de dashboards foi desenvolvido para fornecer uma visão clara das métricas de atendimento. Os dados vêm diretamente do modelo DW, garantindo a precisão dos KPIs, como:
 
 - Quantidade de tickets por categoria.
@@ -391,18 +391,19 @@ https://github.com/user-attachments/assets/2fe0d586-2ed8-46ab-819e-6bd512c24b1f
 
 
 
-# Painel com os tickets - Busca vetorizada 
+# 🔢 Painel com os tickets - Busca vetorizada 
 O painel de tickets agora integra a busca vetorizada (semantic search). Isso permite que o usuário encontre tickets de forma mais intuitiva, utilizando a similaridade de significado entre a consulta e o conteúdo do ticket, mesmo que as palavras exatas não sejam usadas.
 
 https://github.com/user-attachments/assets/30d9abb9-9cf5-449f-801c-5940ac5bfc88
-
-
 
 # Conclusão 
 Ao final desta Sprint 1, todas as atividades propostas foram concluídas com sucesso. 🥳
 
 Estabelecemos os pilares de infraestrutura (CI/CD, SonarQube, VM) e entregamos funcionalidades cruciais para o cliente (Dashboards via DW, Busca Vetorizada e Log de Atividades). A base para a análise de dados e a experiência de busca do usuário foi significativamente aprimorada.
 
-Com essa fundação sólida, a equipe está pronta para avançar para as próximas etapas de desenvolvimento.
+Com essa construção sólida, a equipe está pronta para avançar para as próximas etapas de desenvolvimento.
 
-# Burndown
+# 🔥 Burndown
+
+<img width="1653" height="475" alt="image" src="https://github.com/user-attachments/assets/2c7b8b38-6c5a-4b97-9002-86910abd46ce" />
+
