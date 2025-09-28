@@ -387,8 +387,15 @@ O painel de dashboards foi desenvolvido para fornecer uma visão clara das métr
 - Quantidade de tickets por canal
 - Total de tickets
 
+https://github.com/user-attachments/assets/2fe0d586-2ed8-46ab-819e-6bd512c24b1f
+
+
+
 # Painel com os tickets - Busca vetorizada 
 O painel de tickets agora integra a busca vetorizada (semantic search). Isso permite que o usuário encontre tickets de forma mais intuitiva, utilizando a similaridade de significado entre a consulta e o conteúdo do ticket, mesmo que as palavras exatas não sejam usadas.
+
+https://github.com/user-attachments/assets/30d9abb9-9cf5-449f-801c-5940ac5bfc88
+
 
 
 
