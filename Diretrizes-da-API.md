@@ -1,4 +1,3 @@
-# Diretrizes da API
 
 Bem-vindo às **Diretrizes da API** da nossa equipe.  
 Este documento serve como guia oficial para padronização, comunicação e colaboração em nosso ambiente de desenvolvimento.  
