@@ -5,7 +5,7 @@ Siga estas orientações para garantir um fluxo de trabalho consistente e eficie
 
 ---
 
-## 🧩 Regras de Desenvolvimento
+# Regras de Desenvolvimento
 
 As regras de desenvolvimento são implementadas para garantir a qualidade, manutenção e escalabilidade do nosso código.  
 Todos os membros da equipe devem seguir estas diretrizes para manter a consistência em todo o projeto.  
@@ -13,7 +13,7 @@ Nosso foco é criar código limpo, testável e de fácil compreensão.
 
 ---
 
-## 📂 Repositórios
+## Repositórios
 
 Nossos repositórios são organizados para facilitar o acesso e o desenvolvimento colaborativo.  
 Mantemos repositórios separados para o **frontend**, **backend**, **x**, **y** e **z**, com permissões adequadas para cada membro.  
@@ -26,7 +26,7 @@ Cada repositório contém sua própria documentação e instruções específica
 
 ---
 
-## 🧱 Padrões de Commit
+## Padrões de Commit
 
 Seguir padrões de commit consistentes é essencial para manter a legibilidade e rastreabilidade do histórico do projeto.  
 Use mensagens claras e descritivas que expliquem o **"o quê"** e o **"por quê"** da alteração.
@@ -37,12 +37,12 @@ Use mensagens claras e descritivas que expliquem o **"o quê"** e o **"por quê"
 [TASK]: [TIPO] (Descrição)
 ```
 
-### 🔹 Formato `[TASK]`
+### Formato `[TASK]`
 Deve seguir o padrão usado no Jira:  
 **API-[NUMERO DA TASK]**  
 > *Exceto em tasks do tipo `PREP` e `DOC`, que não possuem chave no Jira.*
 
-### 🔹 Formato `[TIPO]`
+###  Formato `[TIPO]`
 
 | Tipo | Descrição |
 |------|------------|
@@ -55,14 +55,14 @@ Deve seguir o padrão usado no Jira:
 | TEST | Testes |
 | CHORE | Manutenção |
 
-### 🔹 Formato `[Descrição]`
+### Formato `[Descrição]`
 Descrição concisa (máx. 50 caracteres).  
 **Exemplo:**  
 `API-06-feat: implementa autenticação via JWT`
 
 ---
 
-## 🌿 Regras de Branch
+## Regras de Branch
 
 Para manter o código organizado e colaborativo, seguimos uma estrutura simples de rastreamento.
 
@@ -80,7 +80,7 @@ Exemplo: `API-06-Autenticação JWT`
 
 ---
 
-## 🏗️ Hierarquia de Branches
+## Hierarquia de Branches
 
 | Branch | Descrição |
 |--------|------------|
@@ -99,14 +99,14 @@ Demonstração Visual:
 
 ---
 
-## 🚀 Origens e Deploy
+## Origens e Deploy
 
 - **main:** deploy de produção.  
 - **develop:** deploy de homologação.
 
 ---
 
-## ⚙️ Fluxo de Trabalho e Regras Gerais
+## Fluxo de Trabalho e Regras Gerais
 
 - Crie branches a partir da Sprint.  
 - Não realize merges quebrados.  
@@ -116,14 +116,14 @@ Demonstração Visual:
 
 ---
 
-## 📅 Reuniões
+## Reuniões
 
-### 🔹 Planejamento
+### Planejamento
 - **Quando:** início de cada sprint  
 - **Duração:** até 2 horas  
 - **Objetivo:** definir escopo e estimativas (planning poker)
 
-### 🔹 Retrospectiva
+### Retrospectiva
 - **Quando:** quartas-feiras, após reunião dos masters  
 - **Duração:** até 1 hora  
 - **Objetivo:** revisar acertos, melhorias e próximos passos  
@@ -132,13 +132,13 @@ Demonstração Visual:
 
 ---
 
-## 🤝 Regras de Convivência
+## Regras de Convivência
 
 Para um ambiente colaborativo e saudável, seguimos diretrizes de respeito, clareza e produtividade.
 
 ---
 
-### 🟢 Soft Rules
+### Soft Rules
 
 - **Comunicação:** clara e objetiva; use canais oficiais (WhatsApp).  
 - **Pontualidade:** respeite horários e prazos.  
@@ -147,7 +147,7 @@ Para um ambiente colaborativo e saudável, seguimos diretrizes de respeito, clar
 
 ---
 
-### 🔴 Hard Rules
+### Hard Rules
 
 Regras inflexíveis, passíveis de desligamento por justa causa:
 
