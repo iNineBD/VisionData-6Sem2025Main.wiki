@@ -30,9 +30,7 @@ Otherwise you can use the microsoft login, but only with the authorized email. (
 
 ## 🔍 3. Searching for Tickets
 
-1. Navigate to the **Search Panel**.  
-<img width="252" height="864" alt="image" src="https://github.com/user-attachments/assets/b2b8b8f8-686e-4456-8906-edb67990a6db" />
-
+1. Navigate to the **Tickets Panel**.  
 2. Type one or more **keywords** related to your issue.  
 3. Click **Search** or press `Enter`. 
 4. Results will appear in order of relevance, showing:
@@ -40,7 +38,8 @@ Otherwise you can use the microsoft login, but only with the authorized email. (
    - Description  
    - Resolution summary  
    - Tags and related issues  
-<img width="1787" height="917" alt="image" src="https://github.com/user-attachments/assets/584fbf58-3bef-45d9-84ed-cf7e3122d270" />
+<img width="1447" height="685" alt="image" src="https://github.com/user-attachments/assets/d5b17afd-a540-43ed-84a6-187b8663fc96" />
+
 
 > 💡 Tip: Use specific terms for more accurate results (e.g., *"login error timeout"*).
 
