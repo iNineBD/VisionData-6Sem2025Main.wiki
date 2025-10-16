@@ -38,7 +38,7 @@ Otherwise you can use the microsoft login, but only with the authorized email. (
    - Description  
    - Resolution summary  
    - Tags and related issues  
-<img width="1447" height="685" alt="image" src="https://github.com/user-attachments/assets/d5b17afd-a540-43ed-84a6-187b8663fc96" />
+<img width="1247" height="485" alt="image" src="https://github.com/user-attachments/assets/d5b17afd-a540-43ed-84a6-187b8663fc96" />
 
 
 > 💡 Tip: Use specific terms for more accurate results (e.g., *"login error timeout"*).
@@ -50,7 +50,9 @@ Otherwise you can use the microsoft login, but only with the authorized email. (
 The dashboard provides visual representations of system metrics, helping monitor performance and identify trends.
 
 ### Available Dashboards
-- **Metrics Overview:** displays quantitative results (e.g., resolved tickets, average response time).  
+- **Metrics Overview:** displays quantitative results (e.g., resolved tickets, average response time). 
+<img width="1247" height="485" alt="image" src="https://github.com/user-attachments/assets/79fe807d-47e7-48c1-89cc-49e335a15324" />
+ 
 - **Quality Insights:** highlights most frequent problems and recurring errors.  
 - **Forecast Dashboard:** presents predictive data for products or clients.  (On developing)
 
