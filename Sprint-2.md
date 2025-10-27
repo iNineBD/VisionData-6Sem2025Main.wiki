@@ -46,8 +46,10 @@ https://github.com/user-attachments/assets/dc45602a-e5e8-413e-9bbe-6bf9b76bd268
 
 Utilizamos o método por JWT com tokens para criação do nosso login, segue abaixo uma breve demonstração de funcionamento:
 <img width="850" height="420" alt="image" src="https://github.com/user-attachments/assets/1eacbbac-8e70-47cf-8a03-ff3535000763" />
+
 - Criação de controle de sessões e níveis de acesso (usuário comum e administrador).  
 <img width="850" height="420" alt="image" src="https://github.com/user-attachments/assets/6819877b-0214-4965-a679-0b723f881373" />
+
 - Integração direta com o módulo de auditoria para registro de login/logout.  
 
 # 📊 Banco de Dados
