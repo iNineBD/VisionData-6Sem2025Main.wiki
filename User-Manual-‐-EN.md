@@ -63,9 +63,24 @@ The dashboard provides visual representations of system metrics, helping monitor
 ## 🤖 5. Artificial Intelligence Insights
 
 The AI module analyzes patterns and user interactions to generate **suggestive insights** such as:
-- Common queries and repeated problems.  
-- Suggested solutions not yet explored.  
-- Predictive alerts for process optimization.  
+- Predictive dashboard with three diferent types of filters, like:
+  - By Company:
+   
+https://github.com/user-attachments/assets/06f0c02d-a35a-4da7-9719-dd3b3b5a5b6a
+
+  - By product
+
+https://github.com/user-attachments/assets/d5bbbcd6-d307-4ddf-b201-5f36d5d8cd6d
+
+
+
+  - By unespecific amount
+
+
+https://github.com/user-attachments/assets/6fe079b1-7277-4c26-953f-fb99f3b6eb66
+
+
+
 
 You can **export** these insights for reports or presentations via the **Export** button. (on Developing)
 
