@@ -100,7 +100,9 @@ Sendo estes os perfis:
 Desenvolvido o endpoint que exporta resultados e análises da inteligência artificial, permitindo integração com ferramentas externas.
 
 
-https://github.com/user-attachments/assets/6c9be880-a7e2-485c-9a86-8bf55465159d
+
+https://github.com/user-attachments/assets/4eb3a23a-2c3c-439c-98e6-10afd77fc0e6
+
 
 
 
