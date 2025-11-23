@@ -1,4 +1,4 @@
-<h1 align="center">🚨 Sprint 3 – 20/10/2025 a 09/11/2025</h1>
+<h1 align="center">🚨 Sprint 3 – 03/11/2025 a 23/11/2025</h1>
 
 # 🎯 Objetivos da Sprint
 A Sprint 3 teve como foco o fortalecimento da **segurança**, **gestão de dados sensíveis**, **controle de acesso**, além da criação de mecanismos que garantam conformidade com a **LGPD**.  
