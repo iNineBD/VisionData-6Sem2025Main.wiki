@@ -166,4 +166,5 @@ Desde já, agradecemos imensamente a participação efetiva de todos os envolvid
 
 # 🔥 Burndown
 *Inserir aqui a imagem do burndown da Sprint.*
+<img width="1615" height="399" alt="image" src="https://github.com/user-attachments/assets/a1a7894d-9500-4c23-8ef8-01df230085d7" />
 
