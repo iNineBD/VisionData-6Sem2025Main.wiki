@@ -25,6 +25,7 @@ Foi desenvolvido o módulo responsável por anonimizar, mascarar e remover dados
 **Inclui:**
 - Remoção lógica e física de dados pessoais.  
 - Registro detalhado das operações em auditoria.
+- Criação de logs utilizando ferramenta Kibanna para rastreamento de requisições no server.
 
 > A entrega garante aderência às normas de proteção de dados e minimização de riscos.
 
@@ -32,27 +33,76 @@ Foi desenvolvido o módulo responsável por anonimizar, mascarar e remover dados
 
 ## 🔐 Controle de Permissões e Consentimento
 Implementado o controle de acesso baseado em regras e perfis.
+Sendo estes os perfis: 
 
-**Principais funcionalidades:**
-- Controle granular por rota, operação e tipo de dado.  
-- Acesso condicionado ao consentimento do usuário.  
-- Auditoria automática das operações sensíveis.
+- Público
+- Suporte  
+- Gerente
+- Administrador  
+
+# **Permissões e Funcionalidades do Sistema**
+
+
+## **Principais funcionalidades**
+
+- **Público (Sem autenticação)**
+  - Cadastrar usuário — `POST /auth/register`
+  - Login com senha — `POST /auth/login`
+  - Login com Microsoft OAuth — `GET /auth/microsoft/login`
+  - Visualizar termo de uso ativo — `GET /auth/terms/active`
+
+- **Todas as roles**
+  - Trocar a própria senha — `POST /auth/change-password`
+  - Excluir a própria conta — `DELETE /auth/delete-account`
+  - Visualizar próprio status de consentimento — `GET /consents/me`
+
+- **SUPPORT (Suporte)**
+  - Todas as permissões de autenticado +
+  - Visualizar métricas de tickets — `GET /metrics/tickets/*`
+  - Visualizar e buscar tickets
+    - `GET /tickets/:id`
+    - `GET /tickets/query`
+
+- **MANAGER (Gerente)**
+  - Todas as permissões do SUPPORT +
+  - **Gerenciamento de usuários**
+    - Listar usuários — `GET /users`
+    - Visualizar usuário específico — `GET /users/:id`
+    - Editar usuário — `PUT /users/:id`
+
+- **ADMIN (Administrador)**
+  - Todas as permissões do MANAGER +
+  - **Exclusão de usuários**
+    - Excluir outros usuários — `DELETE /users/:id`
+  - **Gerenciamento de termos de uso**
+    - Listar todos os termos — `GET /terms`
+    - Criar novo termo — `POST /terms`
+  - Visualizar consentimento de qualquer usuário — `GET /consents/user/:userId`
 
 ---
 
-## 🧩 Gestão de Perfis e Níveis de Acesso
-Criada a estrutura de níveis de permissão, permitindo:
+## **Resumo das funcionalidades**
 
-- Usuário Comum  
-- Analista  
-- Administrador  
+| **Funcionalidade**           | **SUPPORT** | **MANAGER** | **ADMIN** |
+|------------------------------|:-----------:|:-----------:|:---------:|
+| Métricas e Tickets           | ✔️          | ✔️          | ✔️        |
+| Visualizar Usuários          | ❌          | ✔️          | ✔️        |
+| Editar Usuários              | ❌          | ✔️          | ✔️        |
+| Excluir Usuários             | ❌          | ✔️          | ✔️        |
+| Gerenciar Termos de Uso      | ❌          | ❌          | ✔️        |
+| Visualizar Consentimentos    | Próprio     | Próprio     | Todos     |
+| Excluir Própria Conta        | ✔️          | ✔️          | ✔️        |
+| Trocar Própria Senha         | ✔️          | ✔️          | ✔️        |
 
 ---
 
 ## 📤 Exportação de Insights (IA)
 Desenvolvido o endpoint que exporta resultados e análises da inteligência artificial, permitindo integração com ferramentas externas.
 
-> A integração final com dashboards será feita na Sprint 4.
+
+https://github.com/user-attachments/assets/6c9be880-a7e2-485c-9a86-8bf55465159d
+
+
 
 ---
 
@@ -62,8 +112,28 @@ Melhorias implementadas:
 - Revalidação periódica do token.  
 - Política de bloqueio após tentativas incorretas.  
 - Reforço de senha e fluxo de redefinição.
+- Login via Microsoft.
+
+
+https://github.com/user-attachments/assets/e2f8fa48-4e8c-4522-89bc-fc8b09cc7e53
+
+
+
 
 ---
+
+## 👥Gerenciamento de usuários
+Desenvolvido funcionalidade para gerenciamento de usuários, isto é:
+   - Edição
+
+https://github.com/user-attachments/assets/fa42cba7-e5b6-4933-9885-ef0a5ef433c9
+
+   - Exclusão
+
+
+https://github.com/user-attachments/assets/80777b11-bee5-4fff-98e2-21b0d2a71532
+
+> o usuário cadastrado sempre irá acessar com o nível mais baixo de permissão, e ao ser deletado, suas alterações em log permanecem referenciadas, mas seus dados sensíveis serão todos adaptados e/ou excluídos para evitar qualquer tipo de vazamentos.
 
 ## 📘 Manual do Usuário
 Criada a última versão contendo:
@@ -73,15 +143,6 @@ Criada a última versão contendo:
 - Permissões  
 - Primeiros passos no sistema  
 - Exportação de insights
-
----
-
-# 📊 Banco de Dados
-Atualizações importantes realizadas:
-
-- Preparação da estrutura para backup automático de logs.  
-
----
 
 # 📈 Status Geral da Sprint
 
@@ -97,13 +158,9 @@ Atualizações importantes realizadas:
 ---
 
 # 🧩 Conclusão
-A equipe avançou significativamente nas áreas de segurança, privacidade e governança de dados.  
-Com essas bases consolidadas, a próxima Sprint terá como foco:
+A equipe avançou significativamente nas áreas de segurança, privacidade e governança de dados, conseguindo com sucesso entregar tudo que foi prometido a sprint, também resolvendo pendências passadas e finalizando o projeto API com sucesso!
 
-- Finalizar a exportação de insights.  
-- Realizar integração dos dashboards.  
-- Implementar mecanismos de backup e persistência de logs.  
-- Expandir o manual com conteúdos visuais.  
+Desde já, agradecemos imensamente a participação efetiva de todos os envolvidos, sendo estes docentes, empresa e alunos.  
 
 ---
 
