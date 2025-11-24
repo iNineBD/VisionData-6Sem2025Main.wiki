@@ -51,7 +51,7 @@ The dashboard provides visual representations of system metrics, helping monitor
 
 ### Available Dashboards
 - **Metrics Overview:** displays quantitative results (e.g., resolved tickets, average response time). 
-<img width="1700" height="600" alt="image" src="https://github.com/user-attachments/assets/70f2f84c-fc4b-4694-a5f6-1b6b03d7e9c5" />
+<img width="1400" height="600" alt="image" src="https://github.com/user-attachments/assets/70f2f84c-fc4b-4694-a5f6-1b6b03d7e9c5" />
 
 - **Quality Insights:** highlights most frequent problems and recurring errors.  
 - **Forecast Dashboard:** presents predictive data for products or clients.  (On developing)
